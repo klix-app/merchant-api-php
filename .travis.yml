@@ -5,5 +5,11 @@ php:
   - '8.2'
   - '8.3'
   - '8.4'
-install: composer install --prefer-dist --no-progress
+  - '8.5'
+env:
+  - GUZZLE_VERSION=7
+  - GUZZLE_VERSION=8
+install:
+  - composer require --no-update "guzzlehttp/guzzle:^${GUZZLE_VERSION}.0"
+  - composer update --prefer-dist --no-progress
 script: vendor/bin/phpunit

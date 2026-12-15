@@ -6,7 +6,7 @@
     "homepage": "https://klix.app",
     "require": {
         "php": ">=8.0",
-        "guzzlehttp/guzzle": "^7.0",
+        "guzzlehttp/guzzle": "^7.0 || ^8.0",
         "netresearch/jsonmapper": "^4.0"
     },
     "license": "MIT",
